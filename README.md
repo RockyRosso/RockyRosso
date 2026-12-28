@@ -47,7 +47,7 @@
 
 ---
 
-🖥️ Check out by website
+🖥️ Check out my website
 https://rockyrosso.xyz
 
 ☕ [Buy me a coffee](https://buymeacoffee.com/rockyrosso)
